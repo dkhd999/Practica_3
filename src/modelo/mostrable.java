@@ -1,8 +1,5 @@
 package modelo;
 
-/**
- * @author Usuario
- */
-public interface Mostrable {
+public interface mostrable {
     public void mostrarDetalle();
 }

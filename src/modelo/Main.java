@@ -163,14 +163,14 @@ public class Main {
         System.out.println("Cliente 1: " + c1.nombre + " " + c1.apellido);
         System.out.println("Vendedor 4: " + v4.nombre + " " + v4.apellido);
         
-        System.out.println("\n--- PRUEBA DE HERENCIA, CLASE ABSTRACTA E INTERFAZ ---");
+     System.out.println("\n--- PRUEBA DE HERENCIA, CLASE ABSTRACTA E INTERFAZ ---");
         System.out.println("Tipo: " + c1.tipoDePersona());
-        c1.mostrarDatos();
+        c1.mostrarDetalle(); 
         
         System.out.println("Tipo: " + prov1.tipoDePersona());
-        prov1.mostrarDatos();
+        prov1.mostrarDetalle(); 
         
         System.out.println("Tipo: " + v5.tipoDePersona());
-        v5.mostrarDatos();
+        v5.mostrarDetalle(); 
     }   
 }

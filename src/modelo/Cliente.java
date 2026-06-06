@@ -14,7 +14,6 @@ public class Cliente extends Persona {
         return "Cliente";
     }
 
-    @Override
     public void mostrarDetalle() {
         System.out.println("Soy el cliente: " + nombre + " " + apellido);
     }

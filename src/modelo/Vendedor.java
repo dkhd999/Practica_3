@@ -1,21 +1,18 @@
 package modelo;
 
-/**
- * @author Usuario
- */
-public class Proveedor extends Persona {
-    public int idProveedor;
-    public String empresa;
-    public String telefono;
-    public String ciudad;
+public class Vendedor extends Persona {
+    public int idVendedor;
+    public String apellido;
+    public String turno;
+    public double sueldo;
 
     @Override
     public String tipoDePersona() {
-        return "Proveedor";
+        return "Vendedor";
     }
 
     @Override
     public void mostrarDetalle() {
-        System.out.println("Soy el proveedor: " + nombre + " de la empresa " + empresa);
+        System.out.println("Soy el vendedor: " + nombre + " " + apellido + " (Turno: " + turno + ")");
     }
-} // <-- Asegúrate de que solo haya UNA llave de cierre aquí al final
+}
